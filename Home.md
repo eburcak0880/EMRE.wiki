@@ -1,0 +1,1 @@
+Welcome to the EMRE wiki! MERHABA.BEN EMRE . GEZME ÇOK SEVİYORUM. 
